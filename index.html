@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GalleryLoop Slider</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="slider">
+        <div class="slide active">
+            <img src="https://picsum.photos/1200/500?random=1" alt="Abstract colorful artwork"
+                onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDUwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTAwIiBmaWxsPSIjNEY0NkU1Ii8+CjxjaXJjbGUgY3g9IjYwMCIgY3k9IjI1MCIgcj0iMTAwIiBmaWxsPSIjNzQ3NEE0Ii8+Cjx0ZXh0IHg9IjYwMCIgeT0iMjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1zaXplPSIyNCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj5BYnN0cmFjdCBDb2xvcnM8L3RleHQ+Cjwvc3ZnPg=='">
+            <div class="caption">Abstract Colors</div>
+        </div>
+        <div class="slide">
+            <img src="https://picsum.photos/1200/500?random=2" alt="Modern sculpture display"
+                onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDUwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTAwIiBmaWxsPSIjMzc0MTUxIi8+CjxyZWN0IHg9IjUwMCIgeT0iMTUwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzZCN0I4NCIvPgo8dGV4dCB4PSI2MDAiIHk9IjM4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0id2hpdGUiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiI+TW9kZXJuIFNjdWxwdHVyZTwvdGV4dD4KPC9zdmc+'">
+            <div class="caption">Modern Sculpture</div>
+        </div>
+        <div class="slide">
+            <img src="https://picsum.photos/1200/500?random=3" alt="Gallery wall with framed artwork"
+                onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MDAiIHZpZXdCb3g9IjAgMCAxMjAwIDUwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTAwIiBmaWxsPSIjMkQzNzQ4Ii8+CjxyZWN0IHg9IjIwMCIgeT0iMTAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ4NTU2MyIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CjxyZWN0IHg9IjUwMCIgeT0iMTUwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ4NTU2MyIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CjxyZWN0IHg9IjgwMCIgeT0iMTAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgZmlsbD0iIzQ4NTU2MyIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+Cjx0ZXh0IHg9IjYwMCIgeT0iMzgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1zaXplPSIyNCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj5HYWxsZXJ5IFdhbGw8L3RleHQ+Cjwvc3ZnPg=='">
+            <div class="caption">Gallery Wall</div>
+        </div>
+
+        <div class="arrow left" onclick="prevSlide()" tabindex="0" role="button" aria-label="Previous image">&#10094;
+        </div>
+        <div class="arrow right" onclick="nextSlide()" tabindex="0" role="button" aria-label="Next image">&#10095;</div>
+
+        <div class="pause-indicator" id="pauseIndicator">Auto-play paused</div>
+    </div>
+
+    <div class="dots">
+        <span class="dot active" onclick="currentSlide(0)" tabindex="0" role="button" aria-label="Go to slide 1"></span>
+        <span class="dot" onclick="currentSlide(1)" tabindex="0" role="button" aria-label="Go to slide 2"></span>
+        <span class="dot" onclick="currentSlide(2)" tabindex="0" role="button" aria-label="Go to slide 3"></span>
+    </div>
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
